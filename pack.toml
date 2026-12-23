@@ -1,12 +1,12 @@
 name = "Thunder"
 author = "https://github.com/rooneyj9005"
-version = "0.12.10"
+version = "0.12.11"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "08f32b775b9156d12dd7188957694fe359c58c1d35602de6d555cb61847cb591"
+hash = "ab1cddfdd7b58d4defdc293d02bf1a6316c2314ef64aa519d512016f4a6cf2c7"
 
 [versions]
 forge = "47.4.13"

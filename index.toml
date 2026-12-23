@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "bfd97e41f7fa458cc788a4269a89e3d5d1567454e5f3bf7d879f53643ef13172"
+hash = "da50e7ff81f1c50de2cded2eb7be48b9cba155f0f8b91a414eeec2dd51692271"
 
 [[files]]
 file = "config/logbegone.toml"
@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "b45509d9a6942e123bcadeb4ff2fae1f2acb8d8a84fc772ee518a837751fcf40"
+hash = "b537d8ea65ac1a04e24d8471a58ff567cb8de6317536b790db7c40562211ff8a"
 metafile = true
 
 [[files]]
